@@ -3,7 +3,7 @@ public class PyramidLogics {
     public static void main(String[] args) {
         halfPyramid(10);
         invertedHalfPyramid(10);
-        fullPyramid(20);
+        fullPyramid(10);
         invertedFullPyramid(10);
         numberPyramid(10);
         introNumbPyramid(10);
